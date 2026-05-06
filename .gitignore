@@ -1,21 +1,11 @@
-# Virtual environment
-venv/
-.venv/
+# IDE
+.idea/
+*.iml
 
-# Python cache
+# Python
 __pycache__/
 *.pyc
-*.pyo
 
-# IDE (IntelliJ / PyCharm)
-.idea/
-
-# Logs
-*.log
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Reports (se quiser não subir resultados)
-reports/
+# Virtual env
+venv/
+.venv/

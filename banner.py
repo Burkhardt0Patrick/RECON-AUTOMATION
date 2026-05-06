@@ -1,0 +1,1 @@
+banner = sock.recv(1024)

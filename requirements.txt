@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+python-whois
+dnspython
+colorama
+builtwith
+python-nmap
+rich
